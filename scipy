@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+requests==2.31.0
+scipy==1.11.4
+numpy==1.26.2
+flask==3.0.0
+gunicorn==21.2.0
